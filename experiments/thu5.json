@@ -1,0 +1,10 @@
+{
+  "note": "Giữ thu2 (tốt nhất), lặp ảnh thật 3 lần: tăng trọng số ảnh thật so với 100 ảnh mô phỏng để model bám miền thật hơn, kỳ vọng AP50 thật tăng.",
+  "real": 3,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

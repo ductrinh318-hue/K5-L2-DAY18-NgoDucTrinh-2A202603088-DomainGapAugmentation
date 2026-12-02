@@ -1,0 +1,10 @@
+{
+  "note": "Giữ thu2, dán người cắt từ simulator vào ảnh thật (nâng cao): person là lớp yếu nhất (39.1) vì train thật chỉ có 14 người, kỳ vọng AP50 person tăng.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {"copies": 1, "paste_person": 3, "apply_to": "real"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
